@@ -10,7 +10,9 @@ This page describes how you to export a unit from one WISE instance and import i
 
 # Importing a unit into WISE
 1. Login to WISE as admin user, or a user with admin privileges.
-2. Click on the profile button at the top-right and select "Admin Tools" in the drop-down menu.
+2. Click on the profile button at the top-right (or top-left if you are using RTL language) and select "Admin Tools" in the drop-down menu.
+<img width="302" alt="Screenshot 2024-09-10 at 2 57 43 PM" src="https://github.com/user-attachments/assets/2d6778d7-4ba2-4635-aba7-063843d4efcb">
+
 3. Click on the "Import a Project" link under the "Project Management" section.
 4. Click on the "Choose File" button in the "Manually Import WISE Project" section.
 5. Select the zip file that you downloaded in the section above, and click on the "Import" button. This will import the unit into WISE. Once the import is completed, you should see a confirmation page with the new unit's information. You can now find this unit in your Unit Library.
