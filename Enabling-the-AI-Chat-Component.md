@@ -7,7 +7,7 @@ Note that you must be an admin user, or a user with the "trusted author" permiss
 # Set up
 1. [Sign up for an OpenAI API key](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
 2. Update the properties settings, and restart WISE. We wrote about which properties to update [here](https://github.com/WISE-Community/WISE-Docker-Server?tab=readme-ov-file#properties-configuration) - search for "OPENAI_API_KEY".
-3. Restart WISE. the "AI Chat" component will become available in the Authoring Tool > create new step/add new component. 
+3. Restart WISE. The "AI Chat" component will become available in the Authoring Tool > create new step/add new component. 
 
 # Giving the trusted author permission to a user
 If you want to grant a non-admin user the ability to add AI Chat components in their units, you must first make them a trusted author. 
