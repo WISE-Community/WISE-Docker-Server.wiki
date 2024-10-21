@@ -16,3 +16,4 @@ If you want to grant a non-admin user the ability to add AI Chat components in t
 2. Find the teacher (using the "Find Teacher" link or "List All Teachers" link)
 3. Click on "Manage User Roles" link
 4. Check the "ROLE_TRUSTED_AUTHOR" option
+5. If the teacher is already logged in, ask them to log out and log back in for the change to take effect.
