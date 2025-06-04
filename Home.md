@@ -1,5 +1,5 @@
-Welcome to the WISE-Docker-Server wiki. Here are some guides for setting up and using WISE. We will be adding more guides in the future.
+Welcome to the WISE-Docker-Server repository! 
 
-- [Transferring units between WISE instances](https://github.com/WISE-Community/WISE-Docker-Server/wiki/Transferring-units-between-WISE-instances)
-- [Enable Speech‐to‐Text transcription in units](https://github.com/WISE-Community/WISE-Docker-Server/wiki/Enable-Speech%E2%80%90to%E2%80%90Text-transcription-in-units)
-- [Enabling the AI Chat Component](https://github.com/WISE-Community/WISE-Docker-Server/wiki/Enabling-the-AI-Chat-Component)
+Please check out [WISE admin documentation](https://wise-community.github.io/docs/admin/) to find guides for WISE administrators.
+
+Please check out [WISE forum](https://wise-discuss.berkeley.edu/) for general WISE questions and discussions.
